@@ -74,14 +74,14 @@ Ejemplo de body para `POST /customers`:
 ## Estructura de cada servicio
 
 ```
-controller/   recibe las peticiones HTTP
-service/      lógica de negocio
-repository/   acceso a datos (Spring Data JPA)
-entity/       entidades del dominio
-dto/          objetos de entrada y salida de la API
-mapper/       conversión entre entidades y DTOs
-exception/    excepciones propias y manejo global de errores
-client/       cliente Feign (solo customer-service)
+Controladores/   recibe las peticiones HTTP
+Servicios/       lógica de negocio
+Repositorios/    acceso a datos (Spring Data JPA)
+Entidades/       entidades del dominio
+DTO/             objetos de entrada y salida de la API
+Mappers/         conversión entre entidades y DTOs
+Excepciones/     excepciones propias y manejo global de errores
+Feign/           cliente Feign (solo customer-service)
 ```
 
 Los controllers nunca devuelven entidades, siempre DTOs.
