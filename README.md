@@ -25,7 +25,7 @@ cliente → customer-service ──(Feign)──► product-service
 
 ## Tecnologías
 
-Java 21, Spring Boot 4.1.2, Spring Cloud 2025.1.4, Spring Data JPA, H2, OpenFeign, Eureka y Lombok.
+Java 21, Spring Boot 4.1.3, Spring Cloud 2025.1.4, Spring Data JPA, H2, OpenFeign, Eureka y Lombok.
 
 ## Orden de arranque
 
